@@ -2,7 +2,7 @@
 
 Portfólio de Alison Pimenta em React com tema claro/escuro e projetos carregados pela API pública do GitHub.
 
-**Deploy:** COLE_AQUI_O_LINK_DA_VERCEL
+**Deploy:** https://react-portfolio-beige-one-27.vercel.app/
 
 ## Telas
 | Desktop | Mobile |
