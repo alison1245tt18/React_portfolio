@@ -1,24 +1,36 @@
 # Portfólio
 
-Entrega parcial do projeto final de Desenvolvimento de Interfaces Dinâmicas e Reativas.
+Portfólio de Alison Pimenta em React com tema claro/escuro e projetos carregados pela API pública do GitHub.
 
-## Escopo
-- Agora: navegação (Início, Projetos, Sobre), tema claro/escuro e lista de repositórios pela API do GitHub.
-- Próximos passos: formulário de contato com validação, detalhes dos projetos e deploy.
+**Deploy:** COLE_AQUI_O_LINK_DA_VERCEL
+
+## Telas
+| Desktop | Mobile |
+|---|---|
+| ![Desktop](desktop.png) | ![Mobile](mobile.png) |
+
+## Tecnologias
+React, Vite, React Router, Tailwind CSS, Context API e API do GitHub.
 
 ## Como rodar
 ```bash
 npm install
 npm run dev
+npm run build
 ```
+
 ## Estrutura
-- `src/components`: peças reutilizáveis (Layout, Header, Footer, Button, Card)
+- `src/components`: peças reutilizáveis
 - `src/pages`: telas ligadas às rotas
 - `src/services`: comunicação com a API
-- `src/contexts`: estado global (tema)
-- `src/hooks`: lógica reutilizável (`useRepos`)
+- `src/contexts`: tema global
+- `src/hooks`: lógica reutilizável
 
-## Reflexão
-**Qual a importância de separar `pages`, `components` e `services` em um projeto que está crescendo?**
+## Reflexões
+**Por que separar `pages`, `components` e `services`?**
 
-Cada parte passa a ter uma responsabilidade clara. As páginas montam as telas, os componentes são reaproveitados em várias delas e os services concentram o acesso à API. Se um endereço ou formato de resposta mudar, o ajuste começa em um só lugar, sem procurar `fetch` espalhado pelo código. Isso também facilita testar, corrigir erros e trabalhar em equipe, porque cada pessoa sabe onde mexer e altera menos os mesmos arquivos.
+Cada parte tem uma responsabilidade: as páginas montam as telas, os componentes são reaproveitados e os services concentram o acesso à API. Assim fica mais fácil achar, corrigir e ampliar o código.
+
+**Qual o impacto de um projeto documentado e publicado, e por que o README é lido primeiro?**
+
+Um projeto publicado permite ver o resultado funcionando sem instalar nada, e a documentação mostra que sei explicar o que construí. O README costuma ser a primeira coisa lida porque aparece na página inicial do repositório e resume o que o projeto faz, com quais tecnologias e onde testar, antes de qualquer análise do código.
