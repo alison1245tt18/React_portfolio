@@ -11,8 +11,6 @@ Entrega parcial do projeto final de Desenvolvimento de Interfaces Dinâmicas e R
 npm install
 npm run dev
 ```
-Edite `src/config.js` com seu nome e usuário do GitHub.
-
 ## Estrutura
 - `src/components`: peças reutilizáveis (Layout, Header, Footer, Button, Card)
 - `src/pages`: telas ligadas às rotas
